@@ -7,10 +7,10 @@ def home():
     return """
     <html>
         <head>
-            <title>Terraform Azure Web App</title>
+            <title>Terraform Web Application</title>
         </head>
         <body>
-            <h1>Terraform Azure Web App Project</h1>
+            <h1>Terraform Azure Project</h1>
 
             <h2>Terraform Commands Used</h2>
             <ul>
